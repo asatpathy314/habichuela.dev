@@ -3,7 +3,6 @@ import Hr from "./Hr.astro";
 import IconX from "@/assets/icons/IconX.svg";
 import IconMoon from "@/assets/icons/IconMoon.svg";
 import IconSearch from "@/assets/icons/IconSearch.svg";
-import IconArchive from "@/assets/icons/IconArchive.svg";
 import IconSunHigh from "@/assets/icons/IconSunHigh.svg";
 import IconMenuDeep from "@/assets/icons/IconMenuDeep.svg";
 import LinkButton from "./LinkButton.astro";
@@ -74,14 +73,6 @@ const isActive = (path: string) => {
             </a>
           </li>
           <li class="col-span-2">
-            <a
-              href="/posts/mission"
-              class:list={{ "active-nav": currentPath === "/posts/mission" }}
-            >
-              Mission
-            </a>
-          </li>
-          <li class="col-span-2">
             <a href="/tags" class:list={{ "active-nav": isActive("/tags") }}>
               Tags
             </a>
@@ -90,22 +81,6 @@ const isActive = (path: string) => {
             <a href="/about" class:list={{ "active-nav": isActive("/about") }}>
               About
             </a>
-          </li>
-          <li class="col-span-2">
-            <LinkButton
-              href="/archived"
-              class:list={[
-                "focus-outline flex justify-center p-3 sm:p-1",
-                {
-                  "active-nav [&>svg]:stroke-accent": isActive("/archived"),
-                },
-              ]}
-              ariaLabel="archived"
-              title="Archived"
-            >
-              <IconArchive class="hidden sm:inline-block" />
-              <span class="sm:sr-only">Archived</span>
-            </LinkButton>
           </li>
           <li class="col-span-1 flex items-center justify-center">
             <LinkButton
