@@ -2,7 +2,7 @@
 title: A reflection on CMU REUSE
 author: Abhishek Satpathy
 pubDatetime: 2025-07-30T18:31:59Z
-modDatetime: 2026-12-07T02:18:29Z
+modDatetime: 2025-07-30T18:31:59Z
 slug: reflection-on-cmu-reuse
 featured: false
 draft: false

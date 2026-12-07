@@ -2,7 +2,7 @@
 title: Threat Modeling with LLMs
 author: Abhishek Satpathy
 pubDatetime: 2026-02-27T00:00:00Z
-modDatetime: 2026-12-07T02:18:29Z
+modDatetime: 2026-03-16T15:44:48Z
 slug: threat-modeling-with-llms
 featured: false
 draft: false
