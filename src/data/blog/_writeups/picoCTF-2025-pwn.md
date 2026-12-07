@@ -7,9 +7,6 @@ slug: picoctf-2025-pwn
 featured: false
 draft: false
 skipModUpdate: true
-tags:
-  - pwn
-  - rev
 
 description: Writeups for echo-valley and handoff in picoCTF 2025.
 ---

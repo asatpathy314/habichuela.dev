@@ -7,10 +7,6 @@ slug: c2c-ctf-quals-pwned
 featured: false
 draft: false
 skipModUpdate: true
-tags:
-  - pwn
-  - c2c-quals
-  - rev
 
 description: A writeup on all the challenges in the pwn category for C2C 2025 qualifier.
 ---

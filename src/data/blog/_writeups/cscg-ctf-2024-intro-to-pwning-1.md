@@ -7,10 +7,6 @@ slug: cscg-intro-to-pwning-1
 featured: false
 draft: false
 skipModUpdate: true
-tags:
-  - pwn
-  - pwntools
-  - CSCG
 
 description: A writeup on "Intro to Pwning 1" for Cyber Security Challenge Germany 2024 (CSCG 2024).
 ---

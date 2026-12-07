@@ -4,9 +4,6 @@ author: Sat Naing
 pubDatetime: 2025-03-20T21:57:45Z
 featured: false
 draft: true
-tags:
-  - TypeScript
-  - Astro
 description: "EXAMPLE POST: About Tailwind Typography Plugin and how you can use it effectively."
 ---
 

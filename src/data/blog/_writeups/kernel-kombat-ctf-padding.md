@@ -7,10 +7,6 @@ slug: kernel-kombat-ctf-padding
 featured: false
 draft: false
 skipModUpdate: true
-tags:
-  - rev
-  - crypto
-  - kernel kombat
 
 description: A writeup on a simple rev/crypto challenge at Kernel Kombat CTF
 ---

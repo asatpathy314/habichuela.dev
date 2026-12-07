@@ -2,14 +2,10 @@
 title: A reflection on CMU REUSE
 author: Abhishek Satpathy
 pubDatetime: 2025-07-30T18:31:59Z
-modDatetime: 2025-07-30T18:31:59Z
+modDatetime: 2026-12-07T02:18:29Z
 slug: reflection-on-cmu-reuse
 featured: false
 draft: false
-tags:
-  - research
-  - ml
-  - swe
 description: A short reflection on my experience in the undergraduate summer research program at Carnegie Mellon.
 ---
 

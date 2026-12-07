@@ -6,8 +6,6 @@ slug: how-to-update-dependencies
 featured: false
 draft: true
 ogImage: ../../../assets/images/forrest-gump-quote.png
-tags:
-  - FAQ
 description: How to update project dependencies and AstroPaper template.
 ---
 

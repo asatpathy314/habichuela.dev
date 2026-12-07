@@ -5,12 +5,6 @@ pubDatetime: 2025-03-20T21:57:45Z
 slug: how-do-i-develop-my-terminal-portfolio-website-with-react
 featured: false
 draft: true
-tags:
-  - JavaScript
-  - ReactJS
-  - ContextAPI
-  - Styled-Components
-  - TypeScript
 description:
   "EXAMPLE POST: Developing a terminal-like website using ReactJS, TypeScript and Styled-Components.
   Includes features like autocomplete, multiple themes, command hints etc."

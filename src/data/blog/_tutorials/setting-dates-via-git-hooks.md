@@ -5,9 +5,6 @@ modDatetime: 2025-03-20T21:58:35Z
 title: How to use Git Hooks to set Created and Modified Dates
 featured: false
 draft: true
-tags:
-  - docs
-  - FAQ
 canonicalURL: https://smale.codes/posts/setting-dates-via-git-hooks/
 description: How to use Git Hooks to set your Created and Modified Dates on AstroPaper
 ---

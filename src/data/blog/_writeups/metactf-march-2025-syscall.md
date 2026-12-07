@@ -7,9 +7,6 @@ slug: metactf-march-2025-syscall
 featured: false
 draft: false
 skipModUpdate: true
-tags:
-  - pwn
-  - metactf
 
 description: Writeup for Syscall Me Maybe from MetaCTFs March 2025 Flash CTF
 ---

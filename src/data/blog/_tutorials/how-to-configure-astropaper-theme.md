@@ -6,9 +6,6 @@ title: How to configure AstroPaper theme
 slug: how-to-configure-astropaper-theme
 featured: true
 draft: true
-tags:
-  - configuration
-  - docs
 description: How you can make AstroPaper theme absolutely yours.
 ---
 

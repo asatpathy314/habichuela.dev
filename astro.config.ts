@@ -15,6 +15,9 @@ import { SITE } from "./src/config";
 export default defineConfig({
   site: SITE.website,
   integrations: [sitemap()],
+  redirects: {
+    "/about": "/",
+  },
   markdown: {
     remarkPlugins: [remarkToc, [remarkCollapse, { test: "Table of contents" }]],
     shikiConfig: {

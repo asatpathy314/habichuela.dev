@@ -6,8 +6,6 @@ title: Predefined color schemes
 slug: predefined-color-schemes
 featured: false
 draft: true
-tags:
-  - color-schemes
 description:
   Some of the well-crafted, predefined color schemes for AstroPaper blog
   theme.
